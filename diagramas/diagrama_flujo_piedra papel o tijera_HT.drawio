@@ -1,0 +1,216 @@
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="piedra-papel-tijera" name="Piedra, Papel o Tijera">
+    <mxGraphModel dx="1005" dy="887" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="2260" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="inicio" parent="1" style="rounded=1;arcSize=50;absoluteArcSize=0;fillColor=#D5E8D4;strokeColor=#82B366;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="Inicio" vertex="1">
+          <mxGeometry height="56" width="160" x="550" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="bienvenida" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;size=0.11;fillColor=#DAE8FC;strokeColor=#6C8EBF;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="&lt;b&gt;Mostrar bienvenida&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;b&gt;Bienvenido al juego Piedra, Papel o Tijera&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="340" x="460" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="inicializar" parent="1" style="rounded=0;fillColor=#FFE6CC;strokeColor=#D79B00;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="&lt;b&gt;Inicializar variables&lt;/b&gt;&lt;br&gt;puntos_jugador = 0&lt;br&gt;puntos_computadora = 0&lt;div&gt;continuar = &quot;si&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="82" width="310" x="475" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="jugada" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;size=0.11;fillColor=#DAE8FC;strokeColor=#6C8EBF;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="&lt;b&gt;Ingresar jugada&lt;/b&gt;&lt;br&gt;1 = Piedra&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; 2 = Papel&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;3 = Tijera&lt;div&gt;Selecciona una opción&lt;/div&gt;&lt;div&gt;(escribe 1, 2 o 3)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="300" x="480" y="436" as="geometry" />
+        </mxCell>
+        <mxCell id="dwiVSrDe8JX_zAB_NWaR-2" edge="1" parent="1" source="valida_jugada" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="pc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="valida_jugada" parent="1" style="rhombus;perimeter=rhombusPerimeter;fillColor=#FFF2CC;strokeColor=#D6B656;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="¿La jugada es 1, 2 o 3?" vertex="1">
+          <mxGeometry height="80" width="280" x="490" y="558" as="geometry" />
+        </mxCell>
+        <mxCell id="error_jugada" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;size=0.11;fillColor=#DAE8FC;strokeColor=#6C8EBF;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="&lt;b&gt;Mostrar mensaje:&lt;/b&gt;&lt;br&gt;Opción inválida. Debe ingresar únicamente 1, 2 o 3" vertex="1">
+          <mxGeometry height="68" width="350" x="890" y="564" as="geometry" />
+        </mxCell>
+        <mxCell id="dwiVSrDe8JX_zAB_NWaR-1" edge="1" parent="1" source="pc" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="empate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pc" parent="1" style="rounded=0;fillColor=#FFE6CC;strokeColor=#D79B00;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="&lt;b&gt;Convertir jugada a entero&amp;nbsp;&lt;/b&gt;&lt;div&gt;jugada = int(jugada)&lt;/div&gt;&lt;div&gt;&lt;b&gt;Generar jugada aleatoria&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;computadora = random.randint(1, 3)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="300" x="480" y="688" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-6" edge="1" parent="1" source="empate" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=-0.009;entryDx=0;entryDy=0;entryPerimeter=0;" target="gana_jugador">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IeB8EbZi28AKQSbUbgm4-1" edge="1" parent="1" source="empate" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="mostrar_empate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="empate" parent="1" style="rhombus;perimeter=rhombusPerimeter;fillColor=#FFF2CC;strokeColor=#D6B656;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="¿Las jugadas son iguales?&lt;div&gt;jugada == computadora&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="300" x="480" y="821" as="geometry" />
+        </mxCell>
+        <mxCell id="mostrar_empate" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;size=0.11;fillColor=#DAE8FC;strokeColor=#6C8EBF;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="&lt;b&gt;Mostrar mensaje: &lt;/b&gt;Empate" vertex="1">
+          <mxGeometry height="68" width="300" x="890" y="827" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-8" edge="1" parent="1" source="gana_jugador" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="punto_jugador">
+          <mxGeometry relative="1" x="0.0002" as="geometry">
+            <mxPoint x="230" y="1148" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-10" edge="1" parent="1" source="gana_jugador" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="punto_pc">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="630" y="1148" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gana_jugador" parent="1" style="rhombus;perimeter=rhombusPerimeter;fillColor=#FFF2CC;strokeColor=#D6B656;whiteSpace=wrap;html=1;fontSize=12;strokeWidth=2;spacing=6;fontFamily=Times New Roman;shapeInside=0;" value="¿El jugador gana la ronda?&amp;nbsp;&lt;div&gt;jugada == 1 y computadora == 3 o&lt;/div&gt;&lt;div&gt;jugada == 2 y computadora == 1 o&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;jugada == 3 y computadora == 2&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="320" x="470" y="964" as="geometry" />
+        </mxCell>
+        <mxCell id="punto_jugador" parent="1" style="rounded=0;fillColor=#FFE6CC;strokeColor=#D79B00;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="Sumar 1 punto al jugador&amp;nbsp;&lt;div&gt;puntos_jugador =&amp;nbsp;&lt;/div&gt;&lt;div&gt;puntos_jugador + 1&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="280" x="95" y="1149" as="geometry" />
+        </mxCell>
+        <mxCell id="punto_pc" parent="1" style="rounded=0;fillColor=#FFE6CC;strokeColor=#D79B00;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="Sumar 1 punto a la computadora&lt;div&gt;puntos_computadora =&amp;nbsp;&lt;/div&gt;&lt;div&gt;puntos_computadora + 1&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="300" x="480" y="1149" as="geometry" />
+        </mxCell>
+        <mxCell id="mostrar_gana" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;size=0.11;fillColor=#DAE8FC;strokeColor=#6C8EBF;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="&lt;b&gt;Mostrar mensaje:&lt;/b&gt;&lt;div&gt;¡Ganaste!&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="300" x="85" y="1259" as="geometry" />
+        </mxCell>
+        <mxCell id="mostrar_pierde" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;size=0.11;fillColor=#DAE8FC;strokeColor=#6C8EBF;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="&lt;b&gt;Mostrar mensaje:&lt;/b&gt;&lt;div&gt;¡Perdiste!&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="320" x="470" y="1259" as="geometry" />
+        </mxCell>
+        <mxCell id="acumulado" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;size=0.11;fillColor=#DAE8FC;strokeColor=#6C8EBF;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="&lt;b&gt;Mostrar marcador acumulado&lt;/b&gt;&lt;br&gt;puntos_jugador&lt;div&gt;puntos_computadora&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="330" x="465" y="1399" as="geometry" />
+        </mxCell>
+        <mxCell id="repetir" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;size=0.11;fillColor=#DAE8FC;strokeColor=#6C8EBF;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="&lt;b&gt;¿Deseas jugar nuevamente?&lt;/b&gt;&lt;div&gt;(si/no)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="300" x="480" y="1524" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-15" edge="1" parent="1" source="valida_respuesta" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="continuar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-20" edge="1" parent="1" source="continuar" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="jugada">
+          <mxGeometry relative="1" x="-0.7449" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="1848" />
+              <mxPoint x="60" y="1699" />
+              <mxPoint x="60" y="470" />
+            </Array>
+            <mxPoint x="510" y="1849.0000000000005" as="sourcePoint" />
+            <mxPoint x="496.5" y="518" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IeB8EbZi28AKQSbUbgm4-3" edge="1" parent="1" source="valida_respuesta" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="error_respuesta">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="valida_respuesta" parent="1" style="rhombus;perimeter=rhombusPerimeter;fillColor=#FFF2CC;strokeColor=#D6B656;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="¿La respuesta es &quot;si&quot; o &quot;no&quot;?" vertex="1">
+          <mxGeometry height="80" width="300" x="480" y="1658" as="geometry" />
+        </mxCell>
+        <mxCell id="error_respuesta" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;size=0.11;fillColor=#DAE8FC;strokeColor=#6C8EBF;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="&lt;b&gt;Mostrar mensaje:&lt;/b&gt;&lt;div&gt;Opción inválida.&lt;/div&gt;&lt;div&gt;Ingresa si o no.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="350" x="865" y="1664" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-16" edge="1" parent="1" source="continuar" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="final">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="continuar" parent="1" style="rhombus;perimeter=rhombusPerimeter;fillColor=#FFF2CC;strokeColor=#D6B656;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="¿Desea jugar nuevamente?&lt;br&gt;continuar == &quot;si&quot;" vertex="1">
+          <mxGeometry height="80" width="300" x="480" y="1808" as="geometry" />
+        </mxCell>
+        <mxCell id="final" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;size=0.11;fillColor=#DAE8FC;strokeColor=#6C8EBF;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="&lt;b&gt;Mostrar marcador final&lt;/b&gt;&lt;br&gt;puntos_jugador&lt;div&gt;&amp;nbsp;puntos_computadora&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="330" x="465" y="1954" as="geometry" />
+        </mxCell>
+        <mxCell id="despedida" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;size=0.11;fillColor=#DAE8FC;strokeColor=#6C8EBF;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="&lt;b&gt;Mostrar mensaje:&lt;/b&gt;&lt;br&gt;¡Muchas gracias por jugar!" vertex="1">
+          <mxGeometry height="68" width="300" x="480" y="2064" as="geometry" />
+        </mxCell>
+        <mxCell id="fin" parent="1" style="rounded=1;arcSize=50;absoluteArcSize=0;fillColor=#D5E8D4;strokeColor=#82B366;whiteSpace=wrap;html=1;fontSize=14;strokeWidth=2;spacing=6;fontFamily=Times New Roman;" value="Fin" vertex="1">
+          <mxGeometry height="56" width="160" x="550" y="2170" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="inicio" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;fontFamily=Times New Roman;" target="bienvenida" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="bienvenida" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;fontFamily=Times New Roman;" target="inicializar" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="inicializar" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;fontFamily=Times New Roman;" target="jugada" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="jugada" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;fontFamily=Times New Roman;" target="valida_jugada" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="valida_jugada" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;fontFamily=Times New Roman;" target="error_jugada" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="error_jugada" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;entryX=1;entryY=0.5;entryPerimeter=1;fontFamily=Times New Roman;" target="jugada" value="">
+          <mxGeometry relative="1" x="-0.0661" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="470" />
+            </Array>
+            <mxPoint x="1040" y="560" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="punto_jugador" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;fontFamily=Times New Roman;" target="mostrar_gana" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="punto_pc" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;fontFamily=Times New Roman;" target="mostrar_pierde" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="mostrar_gana" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;fontFamily=Times New Roman;" target="acumulado" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="235" y="1433" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="mostrar_pierde" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;fontFamily=Times New Roman;" target="acumulado" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="mostrar_empate" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=1;entryY=0.5;entryPerimeter=1;fontFamily=Times New Roman;" target="acumulado" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="1433" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="acumulado" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;fontFamily=Times New Roman;" target="repetir" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="repetir" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;fontFamily=Times New Roman;" target="valida_respuesta" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="error_respuesta" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;exitPerimeter=1;entryX=1;entryY=0.5;entryPerimeter=1;fontFamily=Times New Roman;" target="repetir" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="1558" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e25" edge="1" parent="1" source="final" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;fontFamily=Times New Roman;" target="despedida" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" edge="1" parent="1" source="despedida" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#465366;strokeWidth=2;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;fontFamily=Times New Roman;" target="fin" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#FF3333;fontSize=17;" value="NO" vertex="1">
+          <mxGeometry height="30" width="60" x="808" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#00CC00;fontSize=17;" value="Sí" vertex="1">
+          <mxGeometry height="30" width="60" x="651" y="647" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#00CC00;fontSize=17;" value="Sí" vertex="1">
+          <mxGeometry height="30" width="60" x="809" y="829" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#FF3333;fontSize=17;" value="NO" vertex="1">
+          <mxGeometry height="30" width="60" x="634" y="911" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#FF3333;fontSize=17;" value="NO" vertex="1">
+          <mxGeometry height="30" width="60" x="634" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#FF3333;fontSize=17;" value="NO" vertex="1">
+          <mxGeometry height="30" width="60" x="809" y="1672" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#00CC00;fontSize=17;" value="Sí" vertex="1">
+          <mxGeometry height="30" width="60" x="621" y="1758" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#FF3333;fontSize=17;" value="NO" vertex="1">
+          <mxGeometry height="30" width="60" x="623" y="1905" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#00CC00;fontSize=17;" value="Sí" vertex="1">
+          <mxGeometry height="30" width="60" x="249" y="1823" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;rotation=-90;" value="Se juega otra ronda conservando el marcador&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="270" x="-87" y="1084" as="geometry" />
+        </mxCell>
+        <mxCell id="31bSwK0FxxMhfSDrTqcC-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#00CC00;fontSize=17;" value="Sí" vertex="1">
+          <mxGeometry height="30" width="60" x="325" y="1030" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
