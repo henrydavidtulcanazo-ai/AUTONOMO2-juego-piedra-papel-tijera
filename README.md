@@ -10,11 +10,13 @@
 | Asignatura | Lógica de Programación |
 | Estudiante | Henry David Tulcanazo Guerrero |
 | Docente | MSc. Estefanía Heredia |
-| Año | 2026 |
+| Fecha | 13 de diciembre de 2026 |
 
 **Versión:** Proyecto Integrador · Aplicación de estructuras de datos y funciones.
 
 **Accesos:** [Código fuente](ht_piedra_papel_tijera.py) · [Diagramas](diagramas/) · [Evidencias](evidencias/) · [Documentación anterior del Autónomo 2](https://github.com/henrydavidtulcanazo-ai/AUTONOMO2-juego-piedra-papel-tijera/blob/dd2bd9d/README.md).
+
+**Documento académico:** [Informe final en PDF](documentacion/Informe_Final_Proyecto_Integrador_HT.pdf)
 
 ## Índice
 
