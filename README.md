@@ -167,6 +167,21 @@ Los diagramas conservan la simbología del diseño anterior: terminales para ini
 
 </details>
 
+
+### Diagramas complementarios del Proyecto Integrador
+
+#### Diagrama de funcionalidad
+
+El diagrama representa las interacciones del jugador con el sistema, desde el inicio de la partida hasta la consulta de los resultados finales.
+
+![Diagrama de funcionalidad](diagramas/Diagrama_Funcional_Proyecto_Integrador_HT.png)
+
+#### Diagrama de arquitectura de software
+
+El diagrama representa la organización lógica del programa, la separación de responsabilidades mediante funciones y la utilización de tuplas, listas y diccionarios.
+
+![Diagrama de arquitectura](diagramas/Diagrama_Arquitectura_Proyecto_Integrador_HT.png)
+
 ## 5. Desarrollo del programa
 
 ### 5.1. Fundamentos de programación aplicados
